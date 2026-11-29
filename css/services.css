@@ -358,7 +358,7 @@
     display: flex;
     flex-direction: column;
     gap: 8px;
-    margin-left: 35%;
+    margin-left: 30%;
 }
 
 .service-cta-heading h2 {
@@ -379,9 +379,11 @@
     align-items: center;
     background-color: var(--color-accent);
     height: 45px;
+    min-width: 120px;
     padding: 0 24px;
     border-radius: 6px;
-    margin-right: 35%;
+    margin-right: 25%;
+    justify-content: center;
     transition: transform 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
 }
 
@@ -405,7 +407,7 @@
     font-weight: 600;
 }
 
-@media (max-width: 1024px) {
+@media (max-width: 1200px) {
     .services-list-container {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 16px;
@@ -418,11 +420,13 @@
     }
 
     .services-benefits-container {
-        grid-template-columns: 30% 70%;
+        grid-template-columns: 1fr;
+        gap: 20px;
     }
 
     .benefit-content {
-        gap: 12px;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
     }
 
     .benefit-content-icon img {
@@ -455,8 +459,14 @@
         font-size: 11px;
     }
 
+    .services-cta-container {
+        justify-content: center;
+        gap: 32px;
+        padding: 24px 5%;
+    }
+
     .service-cta-heading {
-        margin-left: 30%;
+        margin-left: 0;
     }
 
     .service-cta-heading h2 {
@@ -471,6 +481,9 @@
         margin-right: 0;
         padding: 0 16px;
         height: 40px;
+        min-width: 160px;
+        box-sizing: border-box;
+        flex-shrink: 0;
     }
 
     .service-cta-button a span {
@@ -598,6 +611,7 @@
 
     .service-cta-button a {
         gap: 12px;
+        
     }
 
     .service-cta-button a span {
