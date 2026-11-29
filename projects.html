@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+
+<html lang="th">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Projects | BuildCraft</title>
+        <link rel="icon" type="image/png" href="assets/logos/buildcraft-icon.png">
+        <link rel="stylesheet" href="css/variables.css">
+        <link rel="stylesheet" href="css/common.css">
+        <link rel="stylesheet" href="css/projects.css">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Kanit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+        <header>
+            <nav class="navbar">
+                <div class="navbar-logo">
+                    <a href="index.html">
+                        <img src="assets/logos/buildcraft-logo.png" alt="BuildCraft Logo">
+                    </a>
+                </div>
+
+                <ul class="navbar-menu" id="navbar-menu">
+                    <li><a href="index.html" data-i18n="nav.home">หน้าหลัก</a></li>
+                    <li><a href="about.html" data-i18n="nav.about">เกี่ยวกับเรา</a></li>
+                    <li><a href="services.html" data-i18n="nav.services">บริการ</a></li>
+                    <li><a href="projects.html" class="active" data-i18n="nav.projects">ผลงาน</a></li>
+                    <li><a href="contact.html" data-i18n="nav.contact">ติดต่อเรา</a></li>
+                    <li class="mobile-quote-item">
+                        <a class="mobile-quote-button" href="contact.html#quote-form">
+                            <img src="assets/icons/headset.svg" alt="" width="20" height="20">
+                            <span data-i18n="nav.quote-button">ขอใบเสนอราคา</span>
+                        </a>
+                    </li>
+                </ul>
+
+                <div class="navbar-actions">
+                    <button type="button" class="active" data-lang="th">TH</button>
+                    <span class="language-divider">|</span>
+                    <button type="button" data-lang="en">EN</button>
+
+                    <a class="quote-button" href="contact.html#quote-form">
+                        <img src="assets/icons/headset.svg" alt="" width="20" height="20">
+                        <span data-i18n="nav.quote-button">ขอใบเสนอราคา</span>
+                    </a>
+                </div>
+
+                <button class="menu-toggle" type="button" aria-label="เปิดเมนูนำทาง" aria-expanded="false" aria-controls="navbar-menu">☰</button>
+            </nav>
+        </header>
+
+        <main>
+            <section id="projects-banner">
+                <div class="projects-banner-content">
+                    <nav class="projects-breadcrumb">
+                        <ul>
+                            <li class="projects-links">
+                                <a data-i18n="nav.home" href="index.html">หน้าหลัก</a>
+                                <span aria-hidden="true">&gt;</span>
+                                <span data-i18n="nav.our-projects">ผลงาน</span>
+                            </li>
+                        </ul>
+                    </nav>
+                    
+                    <div class="projects-heading-group">
+                        <div class="projects-heading-title">
+                            <h1>
+                                Our
+                                <span>Projects</span>
+                            </h1>
+                        </div>
+
+                        <div class="projects-banner-subtitle">
+                            <p data-i18n="projects.heading-subtitle">
+                                ตัวอย่างโครงการก่อสร้างและงานที่เราดูแล
+                                ส่งมอบจริง ด้วยคุณภาพ มาตรฐาน
+                                และความใส่ใจในทุกรายละเอียด
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="projects-filter">
+                <div class="projects-filter-container">
+                    <div class="project-filter-card">
+                        <button type="button" class="filter-btn active" data-filter="all" data-i18n="filter.all">ทั้งหมด</button>
+                    </div>
+
+                    <div class="project-filter-card">
+                        <button type="button" class="filter-btn" data-filter="house">
+                            <img src="assets/icons/house-building.svg" alt="">
+                            <span data-i18n="filter.house">บ้านพักอาศัย</span>
+                        </button>
+                    </div>
+
+                    <div class="project-filter-card">
+                        <button type="button" class="filter-btn" data-filter="building">
+                            <img src="assets/icons/general-construction.svg" alt="">
+                            <span data-i18n="filter.building">อาคาร / คอนโด</span>
+                        </button>
+                    </div>
+
+                    <div class="project-filter-card">
+                        <button type="button" class="filter-btn" data-filter="warehouse">
+                            <img src="assets/icons/house-icon.svg" alt="">
+                            <span data-i18n="filter.warehouse">โรงงาน / โกดัง</span>
+                        </button>
+                    </div>
+
+                    <div class="project-filter-card">
+                        <button type="button" class="filter-btn" data-filter="renovation">
+                            <img src="assets/icons/renovation-wrench.svg" alt="">
+                            <span data-i18n="filter.renovation">ต่อเติม / รีโนเวท</span>
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <section id="projects-gallery">
+                <div class="projects-gallery-container">
+                    <div 
+                        class="project-gallery-card" 
+                        id="modern-house-1" data-category="house" 
+                        data-description-th="บ้านพักอาศัยสองชั้นสไตล์โมเดิร์น เน้นพื้นที่โปร่งโล่งและแสงธรรมชาติ" 
+                        data-description-en="A modern two-story residence designed with open spaces and natural lighting.">
+
+                        <div class="gallery-photo">
+                            <img src="assets/images/project01.png" alt="Modern House 1">
+                        </div>
+
+                        <div class="gallery-content">
+                            <div class="gallery-content-head">
+                                <img src="assets/icons/house-building.svg" alt="">
+                                <p data-i18n="filter.house">บ้านพักอาศัย</p>
+                            </div>
+
+                            <div class="gallery-content-description">
+                                <div class="gallery-content-text">
+                                    <h3 data-i18n="gallery.content.title1">โครงการบ้านพักอาศัย 2 ชั้น</h3>
+
+                                    <div class="gallery-content-subtitle">
+                                        <div class="gallery-content-location">
+                                            <img src="assets/icons/location-pin.svg" alt="">
+                                            <p data-i18n="project.subtitle1">จ.ชุมพร</p>
+                                        </div>
+
+                                        <div class="gallery-content-date">
+                                            <img src="assets/icons/calendar.svg" alt="">
+                                            <p data-i18n="gallery.date-01">เสร็จปี 2025</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="gallery-content-button">
+                                    <button type="button" class="project-detail-btn" data-project="modern-house-1">
+                                        <span data-i18n="gallery.content-button">ดูรายละเอียด</span>
+                                        <img src="assets/icons/arrow-right.svg" alt="">
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div 
+                        class="project-gallery-card" 
+                        id="modern-house-2" data-category="house" 
+                        data-description-th="โครงการบ้านพักอาศัยสไตล์โมเดิร์น พร้อมสระว่ายน้ำส่วนตัว ออกแบบพื้นที่ใช้สอยให้เชื่อมต่อกับธรรมชาติ เน้นความโปร่งสบาย ความเป็นส่วนตัว และความลงตัวของการใช้ชีวิต"
+                        data-description-en="A modern residentail project featuring a private swimming pool, thoughtfully designed living spaces connected to nature, and an emphasis on comfort,
+                        privacy, and contemporary living.">
+                        <div class="gallery-photo">
+                            <img src="assets/images/project02.png" alt="Modern House 2">
+                        </div>
+
+                        <div class="gallery-content">
+                            <div class="gallery-content-head">
+                                <img src="assets/icons/house-building.svg" alt="">
+                                <p data-i18n="filter.house">บ้านพักอาศัย</p>
+                            </div>
+
+                            <div class="gallery-content-description">
+                                <div class="gallery-content-text">
+                                    <h3 data-i18n="gallery.content.title2">โครงการบ้านสไตล์โมเดิร์น</h3>
+
+                                    <div class="gallery-content-subtitle">
+                                        <div class="gallery-content-location">
+                                            <img src="assets/icons/location-pin.svg" alt="">
+                                            <p data-i18n="gallery.subtitle1">จ.สุราษฎร์ธานี</p>
+                                        </div>
+
+                                        <div class="gallery-content-date">
+                                            <img src="assets/icons/calendar.svg" alt="">
+                                            <p data-i18n="gallery.date-02">เสร็จปี 2024</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="gallery-content-button">
+                                    <button type="button" class="project-detail-btn" data-project="modern-house-2">
+                                        <span data-i18n="gallery.content-button">ดูรายละเอียด</span>
+                                        <img src="assets/icons/arrow-right.svg">
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div 
+                        class="project-gallery-card" 
+                        id="house-building-1" 
+                        data-category="building"
+                        data-description-th="โครงการก่อสร้างอาคารพาณิชย์ 3 ชั้น ออกแบบเพื่อรองรับการประกอบธุรกิจและการใช้งานที่หลากหลาย โดดเด่นด้วยสถาปัตยกรรมร่วมสมัย พื้นที่ใช้สอยที่คุ้มค่า และโครงสร้างที่แข็งแรง"
+                        data-description-en="A three-story commercial building disigned to accommodate various business activities,
+                        featuring contemporary architecture, efficient space utilization, and a durable structural design.">
+                        <div class="gallery-photo">
+                            <img src="assets/images/project03.png" alt="House Building 1">
+                        </div>
+
+                        <div class="gallery-content">
+                            <div class="gallery-content-head">
+                                <img src="assets/icons/general-construction.svg" alt="">
+                                <p data-i18n="gallery.building1">อาคารพาณิชย์</p>
+                            </div>
+
+                            <div class="gallery-content-description">
+                                <div class="gallery-content-text">
+                                    <h3 data-i18n="gallery.content.title3">โครงการอาคารพาณิชย์ 3 ชั้น</h3>
+
+                                    <div class="gallery-content-subtitle">
+                                        <div class="gallery-content-location">
+                                            <img src="assets/icons/location-pin.svg" alt="">
+                                            <p data-i18n="project.subtitle3">จ.นครศรีธรรมราช</p>
+                                        </div>
+
+                                        <div class="gallery-content-date">
+                                            <img src="assets/icons/calendar.svg" alt="">
+                                            <p data-i18n="gallery.date-02">เสร็จปี 2024</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="gallery-content-button">
+                                    <button type="button" class="project-detail-btn" data-project="house-building-1">
+                                        <span data-i18n="gallery.content-button">ดูรายละเอียด</span>
+                                        <img src="assets/icons/arrow-right.svg">
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div 
+                        class="project-gallery-card" 
+                        id="warehouse-1" 
+                        data-category="warehouse"
+                        data-description-th="โครงการก่อสร้างโกดังและคลังสินค้าสำหรับธุรกิจอุตสาหกรรมและโลจิสติกส์ ออกแบบพื้นที่จัดเก็บสินค้าให้มีประสิทธิภาพ รองรับการขนถ่ายสินค้าและการใช้งานเครื่องจักร
+                        พร้อมคำนึงถึงความปลอดภัยในการปฏิบัติงาน"
+                        data-description-en="A warehouse and storage facility design for industrial and logistics operations,
+                        featuring efficient storage areas, convenient loading and unloading access,
+                        and practical layouts that prioritize operational safety.">
+                        <div class="gallery-photo">
+                            <img src="assets/images/project04.png" alt="Warehouse 1">
+                        </div>
+
+                        <div class="gallery-content">
+                            <div class="gallery-content-head">
+                                <img src="assets/icons/house-icon.svg" alt="">
+                                <p data-i18n="filter.warehouse">โรงงาน / โกดัง</p>
+                            </div>
+
+                            <div class="gallery-content-description">
+                                <div class="gallery-content-text">
+                                    <h3 data-i18n="gallery.content.title4">โกดังและคลังสินค้า</h3>
+
+                                    <div class="gallery-content-subtitle">
+                                        <div class="gallery-content-location">
+                                            <img src="assets/icons/location-pin.svg" alt="">
+                                            <p data-i18n="project.subtitle4">จ.ระยอง</p>
+                                        </div>
+
+                                        <div class="gallery-content-date">
+                                            <img src="assets/icons/calendar.svg" alt="">
+                                            <p data-i18n="gallery.date-01">เสร็จปี 2025</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="gallery-content-button">
+                                    <button type="button" class="project-detail-btn" data-project="warehouse-1">
+                                        <span data-i18n="gallery.content-button">ดูรายละเอียด</span>
+                                        <img src="assets/icons/arrow-right.svg">
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div 
+                        class="project-gallery-card" 
+                        id="renovation-1" 
+                        data-category="renovation"
+                        data-description-th="โครงการปรับปรุงบ้านพักอาศัยและตกแต่งภายในใหม่ เพื่อเพิ่มความสวยงามและประสิทธิภาพในการใช้พื้นที่ ออกแบบห้องนั่งเล่นให้มีบรรยากาศอบอุ่น ทันสมัย
+                        พร้อมเลือกใช้วัสดุและโทนสีที่กลมกลืนกัน"
+                        data-description-en="A residential renovation and interior design project focused in enhancing aesthetics and space efficiency,
+                        transforming the living area into a warm, modern environment with carefully coordinated materials and colors.">
+                        <div class="gallery-photo">
+                            <img src="assets/images/service-list-card-03.png" alt="Renovation Project">
+                        </div>
+
+                        <div class="gallery-content">
+                            <div class="gallery-content-head">
+                                <img src="assets/icons/renovation-wrench.svg" alt="">
+                                <p data-i18n="filter.renovation">ต่อเติม / รีโนเวท</p>
+                            </div>
+
+                            <div class="gallery-content-description">
+                                <div class="gallery-content-text">
+                                    <h3 data-i18n="gallery.content.title5">รีโนเวทบ้านและตกแต่งภายใน</h3>
+
+                                    <div class="gallery-content-subtitle">
+                                        <div class="gallery-content-location">
+                                            <img src="assets/icons/location-pin.svg" alt="">
+                                            <p data-i18n="project.subtitle1">จ.ชุมพร</p>
+                                        </div>
+
+                                        <div class="gallery-content-date">
+                                            <img src="assets/icons/calendar.svg" alt="">
+                                            <p data-i18n="gallery.date-02">เสร็จปี 2024</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="gallery-content-button">
+                                    <button type="button" class="project-detail-btn" data-project="renovation-1">
+                                        <span data-i18n="gallery.content-button">ดูรายละเอียด</span>
+                                        <img src="assets/icons/arrow-right.svg">
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div 
+                        class="project-gallery-card" 
+                        id="office-building" 
+                        data-category="building"
+                        data-description-th="โครงการก่อสร้างอาคารสำนักงานสไตล์โมเดิร์น ออกแบบพื้นที่ทำงานให้มีความโปร่งโล่งและรับแสงธรรมชาติ พร้อมจัดสรรพื้นที่สำหรับการทำงานร่วมกัน
+                        ห้องประชุม และส่วนต้อนรับ เพื่อสร้างสภาพแวดล้อมการทำงานที่มีประสิทธิภาพ"
+                        data-description-en="A modern corporate office building designed with spacious work environments and natural lighting,
+                        incorporating collaborative workspaces, meeting rooms, and reception areas to support productivity and a professional atmosphere.">
+                        <div class="gallery-photo">
+                            <img src="assets/images/house-building.png" alt="House Building 2">
+                        </div>
+
+                        <div class="gallery-content">
+                            <div class="gallery-content-head">
+                                <img src="assets/icons/general-construction.svg" alt="">
+                                <p data-i18n="gallery.building2">อาคารสำนักงาน</p>
+                            </div>
+
+                            <div class="gallery-content-description">
+                                <div class="gallery-content-text">
+                                    <h3 data-i18n="gallery.content.title6">สำนักงานบริษัทเอกชน</h3>
+
+                                    <div class="gallery-content-subtitle">
+                                        <div class="gallery-content-location">
+                                            <img src="assets/icons/location-pin.svg" alt="">
+                                            <p data-i18n="gallery.subtitle2">กรุงเทพมหานคร</p>
+                                        </div>
+
+                                        <div class="gallery-content-date">
+                                            <img src="assets/icons/calendar.svg" alt="">
+                                            <p data-i18n="gallery.date-01">เสร็จปี 2025</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="gallery-content-button">
+                                    <button type="button" class="project-detail-btn" data-project="office-building">
+                                        <span data-i18n="gallery.content-button">ดูรายละเอียด</span>
+                                        <img src="assets/icons/arrow-right.svg">
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="project-detail-modal">
+                <div 
+                    class="project-modal" 
+                    id="project-modal"
+                    role="dialog"
+                    aria-modal="true"
+                    aria-labelledby="project-modal-title">
+                    <div class="project-modal-content">
+                        <button class="project-modal-close" type="button" aria-label="ปิดรายละเอียดโครงการ">
+                            &times;
+                        </button>
+
+                        <img class="project-modal-image" src="" alt="">
+
+                        <h2 class="project-modal-title" id="project-modal-title"></h2>
+
+                        <div class="project-modal-info">
+                            <div class="project-modal-info-item">
+                                <img src="assets/icons/location-pin.svg" alt="">
+                                <p class="project-modal-location"></p>
+                            </div>
+
+                            <div class="project-modal-info-item">
+                                <img src="assets/icons/calendar.svg" alt="">
+                                <p class="project-modal-year"></p>
+                            </div>
+                        </div>
+
+                        <p class="project-modal-description"></p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="projects-cta">
+                <div class="project-cta-container">
+                    <div class="project-cta-heading">
+                        <h2 data-i18n="project.cta-title">พร้อมเริ่มต้นโครงการของคุณแล้วหรือยัง?</h2>
+                        <p data-i18n="project.cta-subtitle">ให้ BuildCraft ช่วยออกแบบและก่อสร้างโครงการในฝันของคุณ ด้วยทีมงานมืออาชีพ</p>
+                    </div>
+
+                    <div class="project-cta-button">
+                        <a href="contact.html#quote-form">
+                            <span data-i18n="nav.quote-button">ขอใบเสนอราคา</span>
+                            <img src="assets/icons/arrow-right.svg" alt="" width="20" height="20">
+                        </a> 
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="footer-container">
+                <div class="footer-brand">
+                    <h3>BuildCraft</h3>
+                    <span>Construction & Engineering</span>
+                    <p data-i18n="footer.brand-description">บริษัทรับเหมาก่อสร้างครบวงจร พร้อมดูแลทุกขั้นตอน</p>
+                </div>
+
+                <div class="footer-links">
+                    <h3 data-i18n="footer.links-title">เมนูหลัก</h3>
+                    <ul>
+                        <li><a href="index.html" data-i18n="nav.home">หน้าหลัก</a></li>
+                        <li><a href="about.html" data-i18n="nav.about">เกี่ยวกับเรา</a></li>
+                        <li><a href="services.html" data-i18n="nav.services">บริการ</a></li>
+                        <li><a href="projects.html" data-i18n="nav.projects">ผลงาน</a></li>
+                        <li><a href="contact.html" data-i18n="nav.contact">ติดต่อเรา</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-services">
+                    <h3 data-i18n="footer.services-title">บริการของเรา</h3>
+                    <div class="footer-services-links">
+                        <ul>
+                            <li><a href="services.html#house-building" data-i18n="services.card-title1">รับสร้างบ้าน</a></li>
+                            <li><a href="services.html#extension" data-i18n="services.card-title2">ต่อเติมอาคาร</a></li>
+                            <li><a href="services.html#renovation" data-i18n="services.card-title3">รีโนเวท</a></li>
+                            <li><a href="services.html#general-construction" data-i18n="services.card-title4">งานก่อสร้างทั่วไป</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="footer-contact">
+                    <h3 data-i18n="footer.contact-title">ติดต่อเรา</h3>
+
+                    <div class="footer-contact-links">
+                        <ul>
+                            <li><a href="tel:0812345678" data-i18n="contact.tel">โทรศัพท์</a></li>
+                            <li><a href="mailto:contact@buildcraft.com" data-i18n="contact.email">อีเมล</a></li>
+                            <li><a href="contact.html#map" data-i18n="contact.address">ที่อยู่บริษัท</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 BuildCraft. All Rights Reserved.</p>
+            </div>
+        </footer>
+
+        <script src="js/translations.js"></script>
+        <script src="js/main.js"></script>
+    </body>
+</html>

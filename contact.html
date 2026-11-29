@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+
+<html lang="th">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Contact Us | BuildCraft</title>
+
+        <link rel="icon" type="image/png" href="assets/logos/buildcraft-icon.png">
+        <link rel="stylesheet" href="css/variables.css">
+        <link rel="stylesheet" href="css/common.css">
+        <link rel="stylesheet" href="css/contact.css">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Kanit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+        <header>
+            <nav class="navbar">
+                <div class="navbar-logo">
+                    <a href="index.html">
+                        <img src="assets/logos/buildcraft-logo.png" alt="BuildCraft Logo">
+                    </a>
+                </div>
+
+                <ul class="navbar-menu" id="navbar-menu">
+                    <li><a href="index.html" data-i18n="nav.home">หน้าหลัก</a></li>
+                    <li><a href="about.html" data-i18n="nav.about">เกี่ยวกับเรา</a></li>
+                    <li><a href="services.html" data-i18n="nav.services">บริการ</a></li>
+                    <li><a href="projects.html" data-i18n="nav.projects">ผลงาน</a></li>
+                    <li><a href="contact.html" class="active" data-i18n="nav.contact">ติดต่อเรา</a></li>
+                    <li class="mobile-quote-item">
+                        <a class="mobile-quote-button" href="contact.html#quote-form">
+                            <img src="assets/icons/headset.svg" alt="" width="20" height="20">
+                            <span data-i18n="nav.quote-button">ขอใบเสนอราคา</span>
+                        </a>
+                    </li>
+                </ul>
+
+                <div class="navbar-actions">
+                    <button type="button" class="active" data-lang="th">TH</button>
+                    <span class="language-divider">|</span>
+                    <button type="button" data-lang="en">EN</button>
+
+                    <a class="quote-button" href="contact.html#quote-form">
+                        <img src="assets/icons/headset.svg" alt="" width="20" height="20">
+                        <span data-i18n="nav.quote-button">ขอใบเสนอราคา</span>
+                    </a>
+                </div>
+
+                <button class="menu-toggle" type="button" aria-label="เปิดเมนูนำทาง" aria-expanded="false" aria-controls="navbar-menu">☰</button>
+            </nav>
+        </header>
+
+        <main>
+            <section id="contact-banner">
+                <div class="contact-banner-content">
+                    <nav class="contact-breadcrumb">
+                        <ul>
+                            <li class="contact-links">
+                                <a data-i18n="nav.home" href="index.html">หน้าหลัก</a>
+                                <span aria-hidden="true">&gt;</span>
+                                <span data-i18n="nav.contact">ติดต่อเรา</span>
+                            </li>
+                        </ul>
+                    </nav>
+
+                    <div class="contact-heading-group">
+                        <div class="contact-heading-title">
+                            <h1>
+                                Contact
+                                <span>Us</span>
+                            </h1>
+                        </div>
+
+                        <div class="contact-heading-subtitle">
+                            <p data-i18n="contact.heading-subtitle">
+                                หากคุณมีคำถาม ต้องการปรึกษา หรือสนใจใช้บริการของเรา
+                                สามารถติดต่อเราได้ทุกช่องทาง เรายินดีให้บริการครับ
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="quote-form">
+                <div class="quote-form-container">
+                    <div class="quote-form-01">
+                        <div class="quote-form-01-title">
+                            <h2 data-i18n="card.01-title">ข้อมูลการติดต่อ</h2>
+                            <p data-i18n="card.01-subtitle">ติดต่อเราได้ทุกช่องทาง เรายินดีให้บริการ</p>
+                        </div>
+
+                        <div class="quote-form-01-description">
+                            <div class="contact-01">
+                                <img src="assets/icons/contact-phone.svg" alt="">
+
+                                <div class="description-content">
+                                    <h3 data-i18n="description.phone-title">โทรศัพท์</h3>
+                                    <h4>098-123-4567</h4>
+                                    <p data-i18n="description.phone-subtitle">(จันทร์ - เสาร์ 08:00 - 17:00 น.)</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-02">
+                                <img src="assets/icons/contact-email.svg" alt="">
+
+                                <div class="description-content">
+                                    <h3 data-i18n="description.email-title">อีเมล</h3>
+                                    <h4>info@buildcraft.co.th</h4>
+                                    <p data-i18n="description.email-subtitle">ตอบกลับภายใน 24 ชั่วโมง</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-03">
+                                <img src="assets/icons/contact-location.svg" alt="">
+
+                                <div class="description-content">
+                                    <h3 data-i18n="description.location-title">ที่อยู่</h3>
+                                    <h4 data-i18n="description.location-subtitle">123 หมู่ 5 ต.ท่ามะพร้าว อ.เมือง จ.ชุมพร 86000</h4>
+                                </div>
+                            </div>
+
+                            <div class="contact-04">
+                                <img src="assets/icons/contact.svg" alt="">
+
+                                <div class="description-card-04">
+                                    <h3 data-i18n="description.contact-title">ติดตามเรา</h3>
+
+                                    <div class="description-link">
+                                        <div class="link-facebook">
+                                            <a href="https://www.facebook.com/" aria-label="FaceBook">
+                                                <img src="assets/icons/facebook.svg" alt="">
+                                            </a>
+                                        </div>
+
+                                        <div class="link-line">
+                                            <a href="https://www.line.me/" aria-label="Line">
+                                                <img src="assets/icons/line.svg">
+                                            </a>
+                                        </div>
+
+                                        <div class="link-youtube">
+                                            <a href="https://www.youtube.com/" aria-label="YouTube">
+                                                <img src="assets/icons/youtube.svg">
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="quote-form-02">
+                        <div class="quote-form-02-title">
+                            <h2 data-i18n="card.02-title">ส่งข้อความถึงเรา</h2>
+                            <p data-i18n="card.02-subtitle">กรอกข้อมูลด้านล่าง แล้วเราจะติดต่อกลับโดยเร็วที่สุด</p>
+                        </div>
+
+                        <form id="contact-form">
+                            <div class="form-field">
+                                <div class="input-wrapper">
+                                    <img src="assets/icons/contact-form-user.svg" alt="">
+
+                                    <input
+                                        type="text"
+                                        id="full-name"
+                                        name="full-name"
+                                        aria-label="ชื่อ - นามสกุล"
+                                        placeholder="ชื่อ - นามสกุล *"
+                                        data-i18n-placeholder="contact.name"
+                                        required
+                                    >
+                                </div>
+                            
+                                <div class="input-wrapper">
+                                    <img src="assets/icons/contact-form-phone.svg" alt="">
+
+                                    <input
+                                        type="tel"
+                                        id="contact-tel"
+                                        name="phone"
+                                        aria-label="เบอร์โทรศัพท์"
+                                        placeholder="เบอร์โทรศัพท์ *"
+                                        data-i18n-placeholder="contact.phone"
+                                        pattern="[0-9]{10}"
+                                        maxlength="10"
+                                        title="กรุณากรอกเบอร์โทรศัพท์เป็นตัวเลข 10 หลัก"
+                                        data-i18n-title="phone.number"
+                                        required
+                                    >
+                                </div>
+                            </div>
+
+                            <div class="form-email">
+                                <div class="input-wrapper">
+                                    <img src="assets/icons/contact-form-email.svg" alt="">
+
+                                    <input
+                                        type="email"
+                                        id="contact-email"
+                                        name="email"
+                                        aria-label="อีเมล"
+                                        placeholder="อีเมล *"
+                                        data-i18n-placeholder="contact.email-placeholder"
+                                        required
+                                    >
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <img src="assets/icons/contact-form-service.svg" alt="">
+
+                                <select id="service-type" name="service-type" aria-label="ประเภทบริการที่สนใจ">
+                                    <option value="" data-i18n="form.group-select1" selected disabled>เลือกประเภทบริการ</option>
+                                    <option value="house-building" data-i18n="services.card-title1">รับสร้างบ้าน</option>
+                                    <option value="extension" data-i18n="services.card-title2">ต่อเติมอาคาร</option>
+                                    <option value="renovation" data-i18n="services.card-title3">รีโนเวท</option>
+                                    <option value="general-construction" data-i18n="services.card-title4">งานก่อสร้างทั่วไป</option>
+                                    <option value="consultation" data-i18n="form.group-select2">ปรึกษาโครงการ / ขอใบเสนอราคา</option>
+                                </select>
+                            </div>
+
+                            <div class="form-required">
+                                <img src="assets/icons/contact-form-message.svg" alt="">
+
+                                <textarea 
+                                    id="contact-message" 
+                                    name="message"
+                                    aria-label="ข้อความ / รายละเอียด" 
+                                    rows="4" 
+                                    placeholder="ข้อความ / รายละเอียด"
+                                    data-i18n-placeholder="contact.message"
+                                ></textarea>
+                            </div>
+                            
+                            <button type="submit" class="contact-submit">
+                                <img src="assets/icons/contact-form-send.svg" alt="">
+                                <span data-i18n="contact.submit">ส่งข้อความ</span>
+                            </button>
+                        </form>
+                    </div>
+
+                    <div class="quote-form-03">
+                        <div class="quote-form-03-title">
+                            <img src="assets/icons/location-pin.svg" alt="">
+                            <h2 data-i18n="card.03-title">แผนที่ตั้งบริษัท</h2>
+                        </div>
+
+                        <div class="quote-form-map">
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3918.1721362678027!2d99.13801157543793!3d10.874508757375906!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30f8ca5962efcc99%3A0x58825796c63d92cf!2z4LmC4Lij4LiH4LmA4Lij4Li14Lii4LiZ4Lia4LmJ4Liy4LiZ4LmA4Lir4Lih4Li34Lit4LiH4LiX4Lit4LiH!5e0!3m2!1sth!2sth!4v1795874404147!5m2!1sth!2sth" 
+                                width="600" 
+                                height="450" 
+                                style="border:0;" 
+                                allowfullscreen="" 
+                                loading="lazy" 
+                                referrerpolicy="strict-origin-when-cross-origin"
+                            ></iframe>
+                        </div>
+
+                        <div class="quote-form-03-link">
+                            <a href="https://maps.app.goo.gl/5bQxTY1xpbnB7w5Z8">
+                                <img class="icon-map" src="assets/icons/contact-map-route.svg" alt="">
+                                <span data-i18n="quote.map">ดูเส้นทางใน Google Maps</span>
+                                <img class="icon-arrow" src="assets/icons/arrow-right.svg" alt="">
+                            </a>
+                        </div>
+
+                        <div class="quote-form-03-description">
+                            <img src="assets/icons/clock.svg" alt="">
+
+                            <div class="quote-form-03-text">
+                                <h3 data-i18n="text.title">เวลาทำการ</h3>
+                                <h4 data-i18n="text.subtitle1">จันทร์ - เสาร์ 08:00 - 17:00 น.</h4>
+                                <p data-i18n="text.subtitle2">(หยุดวันอาทิตย์ และวันหยุดนักขัตฤกษ์)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <footer>
+            <div class="footer-container">
+                <div class="footer-brand">
+                    <h3>BuildCraft</h3>
+                    <span>Construction & Engineering</span>
+                    <p data-i18n="footer.brand-description">บริษัทรับเหมาก่อสร้างครบวงจร พร้อมดูแลทุกขั้นตอน</p>
+                </div>
+
+                <div class="footer-links">
+                    <h3 data-i18n="footer.links-title">เมนูหลัก</h3>
+                    <ul>
+                        <li><a href="index.html" data-i18n="nav.home">หน้าหลัก</a></li>
+                        <li><a href="about.html" data-i18n="nav.about">เกี่ยวกับเรา</a></li>
+                        <li><a href="services.html" data-i18n="nav.services">บริการ</a></li>
+                        <li><a href="projects.html" data-i18n="nav.projects">ผลงาน</a></li>
+                        <li><a href="contact.html" data-i18n="nav.contact">ติดต่อเรา</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-services">
+                    <h3 data-i18n="footer.services-title">บริการของเรา</h3>
+                    <div class="footer-services-links">
+                        <ul>
+                            <li><a href="services.html#house-building" data-i18n="services.card-title1">รับสร้างบ้าน</a></li>
+                            <li><a href="services.html#extension" data-i18n="services.card-title2">ต่อเติมอาคาร</a></li>
+                            <li><a href="services.html#renovation" data-i18n="services.card-title3">รีโนเวท</a></li>
+                            <li><a href="services.html#general-construction" data-i18n="services.card-title4">งานก่อสร้างทั่วไป</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="footer-contact">
+                    <h3 data-i18n="footer.contact-title">ติดต่อเรา</h3>
+
+                    <div class="footer-contact-links">
+                        <ul>
+                            <li><a href="tel:0812345678" data-i18n="contact.tel">โทรศัพท์</a></li>
+                            <li><a href="mailto:contact@buildcraft.com" data-i18n="contact.email">อีเมล</a></li>
+                            <li><a href="contact.html#map" data-i18n="contact.address">ที่อยู่บริษัท</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 BuildCraft. All Rights Reserved.</p>
+            </div>
+        </footer>
+
+        <script src="js/translations.js"></script>
+        <script src="js/main.js"></script>
+    </body>
+</html>

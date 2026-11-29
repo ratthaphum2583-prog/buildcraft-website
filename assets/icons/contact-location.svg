@@ -1,0 +1,13 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 64 64"
+     width="64"
+     height="64"
+     aria-hidden="true">
+  <circle cx="32" cy="32" r="30" fill="#FF8A00"/>
+  <path
+    d="M32 17C24.5 17 19 22.7 19 30c0 9.1 13 21 13 21s13-11.9 13-21c0-7.3-5.5-13-13-13Z"
+    fill="#111111"
+  />
+  <circle cx="32" cy="30" r="5" fill="#FF8A00"/>
+</svg>

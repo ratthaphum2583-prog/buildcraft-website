@@ -1,0 +1,27 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 64 64"
+     width="64"
+     height="64"
+     aria-hidden="true">
+
+  <circle cx="32" cy="32" r="27"
+          fill="none"
+          stroke="#FFFFFF"
+          stroke-width="2.5"/>
+
+  <path
+    d="M32 18C22.6 18 15 24.1 15 31.7
+       c0 6.8 6.1 12.4 14.3 13.5
+       l-1 6.3 8-6.5
+       C43.7 43.3 49 38.1 49 31.7
+       49 24.1 41.4 18 32 18Z"
+    fill="#FFFFFF"/>
+
+  <text x="32" y="35"
+        font-size="10"
+        font-weight="900"
+        font-family="Arial, sans-serif"
+        fill="#111827"
+        text-anchor="middle">LINE</text>
+</svg>

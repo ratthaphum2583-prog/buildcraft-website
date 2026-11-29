@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+
+<html lang="th">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Services | BuildCraft</title>
+        <link rel="icon" type="image/png" href="assets/logos/buildcraft-icon.png">
+        <link rel="stylesheet" href="css/variables.css">
+        <link rel="stylesheet" href="css/common.css">
+        <link rel="stylesheet" href="css/services.css">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Kanit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+        <header>
+            <nav class="navbar">
+                <div class="navbar-logo">
+                    <a href="index.html">
+                        <img src="assets/logos/buildcraft-logo.png" alt="BuildCraft Logo">
+                    </a>
+                </div>
+
+                <ul class="navbar-menu" id="navbar-menu">
+                    <li><a href="index.html" data-i18n="nav.home">หน้าหลัก</a></li>
+                    <li><a href="about.html" data-i18n="nav.about">เกี่ยวกับเรา</a></li>
+                    <li><a href="services.html" class="active" data-i18n="nav.services">บริการ</a></li>
+                    <li><a href="projects.html" data-i18n="nav.projects">ผลงาน</a></li>
+                    <li><a href="contact.html" data-i18n="nav.contact">ติดต่อเรา</a></li>
+                    <li class="mobile-quote-item">
+                        <a class="mobile-quote-button" href="contact.html#quote-form">
+                            <img src="assets/icons/headset.svg" alt="" width="20" height="20">
+                            <span data-i18n="nav.quote-button">ขอใบเสนอราคา</span>
+                        </a>
+                    </li>
+                </ul>
+
+                <div class="navbar-actions">
+                    <button type="button" class="active" data-lang="th">TH</button>
+                    <span class="language-divider">|</span>
+                    <button type="button" data-lang="en">EN</button>
+
+                    <a class="quote-button" href="contact.html#quote-form">
+                        <img src="assets/icons/headset.svg" alt="" width="20" height="20">
+                        <span data-i18n="nav.quote-button">ขอใบเสนอราคา</span>
+                    </a>
+                </div>
+
+                <button class="menu-toggle" type="button" aria-label="เปิดเมนูนำทาง" aria-expanded="false" aria-controls="navbar-menu">☰</button>
+            </nav>
+
+        </header>
+
+        <main>
+            <section id="services-banner">
+                <div class="services-banner-content">
+                    <nav class="services-breadcrumb">
+                        <ul>
+                            <li class="services-links">
+                                <a data-i18n="nav.home" href="index.html">หน้าหลัก</a>
+                                <span aria-hidden="true">&gt;</span>
+                                <span data-i18n="nav.services">บริการ</span>
+                                
+                            </li>
+                        </ul>
+                    </nav>
+
+                    <div class="services-heading-group">
+                        <div class="services-banner-title">
+                            <h1>
+                                Our
+                                <span>Services</span>
+                            </h1>
+                        </div>
+
+                        <div class="services-banner-subtitle">
+                            <p data-i18n="services.banner-subtitle">
+                                บริการงานก่อสร้างและต่อเติมครบวงจร
+                                ด้วยทีมงานมืออาชีพ มาตรฐานวิศวกรรม
+                                และส่งมอบงานตรงเวลา
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="services-list">
+                <div class="services-list-container">
+                    <div class="service-detail-card" id="house-building">
+                        <a href="contact.html#quote-form">
+                            <div class="service-detail-image">
+                                <img src="assets/images/service-list-card-01.png" alt="House Building">
+                            </div>
+
+                            <div class="service-detail-heading">
+                                <img src="assets/icons/house-building.svg" alt="">
+                                <h2 data-i18n="service.detail-title1">รับสร้างบ้าน</h2>
+                            </div>
+
+                            <div class="service-detail-description">
+                                <p data-i18n="service.detail-description1">
+                                    ออกแบบและก่อสร้างบ้านพักอาศัย
+                                    ตามความต้องการ ทั้งบ้านเดี่ยว
+                                    บ้านแฝด และบ้านสไตล์โมเดิร์น
+                                </p>
+                            </div>
+
+                            <div class="service-detail-arrow">
+                                <img src="assets/icons/arrow-right.svg" alt="">
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="service-detail-card" id="extension">
+                        <a href="contact.html#quote-form">
+                            <div class="service-detail-image">
+                                <img src="assets/images/service-list-card-02.png" alt="Extension">
+                            </div>
+
+                            <div class="service-detail-heading">
+                                <img src="assets/icons/renovation-wrench.svg" alt="">
+                                <h2 data-i18n="service.detail-title2">ต่อเติมอาคาร</h2>
+                            </div>
+
+                            <div class="service-detail-description">
+                                <p data-i18n="service.detail-description2">
+                                    ต่อเติมพื้นที่ใช้งาน เช่น ห้องครัว
+                                    ห้องนั่งเล่น โรงจอดรถ
+                                    และขยายพื้นที่
+                                    ให้ตอบโจทย์การใช้งาน
+                                </p>
+                            </div>
+
+                            <div class="service-detail-arrow">
+                                <img src="assets/icons/arrow-right.svg" alt="">
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="service-detail-card" id="renovation">
+                        <a href="contact.html#quote-form">
+                            <div class="service-detail-image">
+                                <img src="assets/images/service-list-card-03.png" alt="Renovation">
+                            </div>
+
+                            <div class="service-detail-heading">
+                                <img src="assets/icons/renovation-cube.svg" alt="">
+                                <h2 data-i18n="service.detail-title3">รีโนเวท</h2>
+                            </div>
+
+                            <div class="service-detail-description">
+                                <p data-i18n="service.detail-description3">
+                                    ปรับปรุงและตกแต่งอาคารให้ทันสมัย
+                                    เพื่อความสวยงาม และประสิทธิภาพการใช้งาน
+                                </p>
+                            </div>
+
+                            <div class="service-detail-arrow">
+                                <img src="assets/icons/arrow-right.svg" alt="">
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="service-detail-card" id="general-construction">
+                        <a href="contact.html#quote-form">
+                            <div class="service-detail-image">
+                                <img src="assets/images/service-list-card-04.png" alt="General Construction">
+                            </div>
+
+                            <div class="service-detail-heading">
+                                <img src="assets/icons/general-construction.svg" alt="">
+                                <h2 data-i18n="service.detail-title4">งานก่อสร้างทั่วไป</h2>
+                            </div>
+
+                            <div class="service-detail-description">
+                                <p data-i18n="service.detail-description4">
+                                    งานโครงสร้างอาคารพาณิชย์
+                                    โรงงาน โกดัง
+                                    และสิ่งปลูกสร้างอื่น ๆ
+                                    ตามมาตรฐานวิศวกรรม
+                                </p>
+                            </div>
+
+                            <div class="service-detail-arrow">
+                                <img src="assets/icons/arrow-right.svg" alt="">
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <section id="services-benefits">
+                <div class="services-benefits-container">
+                    <div class="benefit-title">
+                        <h2 data-i18n="benefit.title">ทำไมต้องเลือก</h2>
+                        <p>
+                            <span data-i18n="benefit.subtitle">บริการจาก</span>
+                            BuildCraft?
+                        </p>
+                    </div>
+
+                    <div class="benefit-content">
+                        <div class="benefit-content-description">
+                            <div class="benefit-content-icon">
+                                <img src="assets/icons/satisfaction.svg" alt="" width="48" height="48">
+                            </div>
+
+                            <div class="benefit-content-text">
+                                <h3 data-i18n="benefit.content-title1">มาตรฐานงาน</h3>
+                                <p data-i18n="benefit.content-subtitle1">ควบคุมคุณภาพทุกขั้นตอน</p>
+                            </div>
+                        </div>
+
+                        <div class="benefit-content-description">
+                            <div class="benefit-content-icon">
+                                <img src="assets/icons/team.svg" alt="" width="48" height="48">
+                            </div>
+
+                            <div class="benefit-content-text">
+                                <h3 data-i18n="benefit.content-title2">ทีมงานมืออาชีพ</h3>
+                                <p data-i18n="benefit.content-subtitle2">วิศวกรและช่างผู้มีประสบการณ์</p>
+                            </div>
+                        </div>
+
+                        <div class="benefit-content-description">
+                            <div class="benefit-content-icon">
+                                <img src="assets/icons/clock.svg" alt="" width="48" height="48">
+                            </div>
+
+                            <div class="benefit-content-text">
+                                <h3 data-i18n="benefit.content-title3">ส่งมอบตรงเวลา</h3>
+                                <p data-i18n="benefit.content-subtitle3">บริหารงานเป็นระบบ</p>
+                            </div>
+                        </div>
+
+                        <div class="benefit-content-description">
+                            <div class="benefit-content-icon">
+                                <img src="assets/icons/award.svg" alt="" width="48" height="48">
+                            </div>
+
+                            <div class="benefit-content-text">
+                                <h3 data-i18n="benefit.content-title4">รับประกันผลงาน</h3>
+                                <p data-i18n="benefit.content-subtitle4">มั่นใจได้ในคุณภาพ</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="services-cta">
+                <div class="services-cta-container">
+                    <div class="service-cta-heading">
+                        <h2 data-i18n="service.cta-title">สนใจบริการของเรา?</h2>
+                        <p data-i18n="service.cta-subtitle">ปรึกษาโครงการและขอใบเสนอราคาได้ฟรี</p>
+                    </div>
+
+                    <div class="service-cta-button">
+                        <a href="contact.html#quote-form">
+                            <span data-i18n="nav.quote-button">ขอใบเสนอราคา</span>
+                            <img src="assets/icons/arrow-right.svg" alt="" width="20" height="20">
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="footer-container">
+                <div class="footer-brand">
+                    <h3>BuildCraft</h3>
+                    <span>Construction & Engineering</span>
+                    <p data-i18n="footer.brand-description">บริษัทรับเหมาก่อสร้างครบวงจร พร้อมดูแลทุกขั้นตอน</p>
+                </div>
+
+                <div class="footer-links">
+                    <h3 data-i18n="footer.links-title">เมนูหลัก</h3>
+                    <ul>
+                        <li><a href="index.html" data-i18n="nav.home">หน้าหลัก</a></li>
+                        <li><a href="about.html" data-i18n="nav.about">เกี่ยวกับเรา</a></li>
+                        <li><a href="services.html" data-i18n="nav.services">บริการ</a></li>
+                        <li><a href="projects.html" data-i18n="nav.projects">ผลงาน</a></li>
+                        <li><a href="contact.html" data-i18n="nav.contact">ติดต่อเรา</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-services">
+                    <h3 data-i18n="footer.services-title">บริการของเรา</h3>
+                    <div class="footer-services-links">
+                        <ul>
+                            <li><a href="services.html#house-building" data-i18n="services.card-title1">รับสร้างบ้าน</a></li>
+                            <li><a href="services.html#extension" data-i18n="services.card-title2">ต่อเติมอาคาร</a></li>
+                            <li><a href="services.html#renovation" data-i18n="services.card-title3">รีโนเวท</a></li>
+                            <li><a href="services.html#general-construction" data-i18n="services.card-title4">งานก่อสร้างทั่วไป</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="footer-contact">
+                    <h3 data-i18n="footer.contact-title">ติดต่อเรา</h3>
+
+                    <div class="footer-contact-links">
+                        <ul>
+                            <li><a href="tel:0812345678" data-i18n="contact.tel">โทรศัพท์</a></li>
+                            <li><a href="mailto:contact@buildcraft.com" data-i18n="contact.email">อีเมล</a></li>
+                            <li><a href="contact.html#map" data-i18n="contact.address">ที่อยู่บริษัท</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 BuildCraft. All Rights Reserved.</p>
+            </div>
+        </footer>
+
+        <script src="js/translations.js"></script>
+        <script src="js/main.js"></script>
+    </body>
+</html>

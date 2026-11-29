@@ -1,0 +1,28 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="64"
+     height="64"
+     viewBox="0 0 64 64"
+     fill="none"
+     stroke="#FF8500"
+     stroke-width="3.2"
+     stroke-linecap="round"
+     stroke-linejoin="round">
+
+  <!-- Helmet shell -->
+  <path d="M13 43V34C13 24 20 16 29 14"/>
+  <path d="M35 14C44 16 51 24 51 34V43"/>
+
+  <!-- Center reinforcement -->
+  <path d="M29 13H35V35H29Z"/>
+
+  <!-- Helmet brim -->
+  <path d="M13 42H10C7 42 5 44 5 47V50H59V47C59 44 57 42 54 42H51"/>
+  <path d="M13 42H51"/>
+
+  <!-- Side details -->
+  <path d="M19 35V40M45 35V40"/>
+
+  <!-- Base detail -->
+  <path d="M17 55H47"/>
+</svg>

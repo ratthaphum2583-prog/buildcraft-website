@@ -1,0 +1,31 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 64 64"
+     fill="none"
+     stroke="#FF8500"
+     stroke-width="3.5"
+     stroke-linecap="round"
+     stroke-linejoin="round">
+
+  <g transform="rotate(35 32 32)">
+    <!-- ลำตัวจรวด -->
+    <path d="M32 6 C21 13 20 26 22 39
+             L32 45 L42 39
+             C44 26 43 13 32 6Z"/>
+
+    <!-- หน้าต่าง -->
+    <circle cx="32" cy="23" r="5"/>
+
+    <!-- ปีก -->
+    <path d="M22 32 L14 37 L14 47 L23 41"/>
+    <path d="M42 32 L50 37 L50 47 L41 41"/>
+
+    <!-- ฐานจรวด -->
+    <path d="M28 45 L28 51 L36 51 L36 45"/>
+
+    <!-- เปลวไฟ -->
+    <path d="M32 53 L32 60
+             M27 55 L25 59
+             M37 55 L39 59"/>
+  </g>
+</svg>

@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="th">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>About Us | BuildCraft</title>
+        <link rel="icon" type="image/png" href="assets/logos/buildcraft-icon.png">
+        <link rel="stylesheet" href="css/variables.css">
+        <link rel="stylesheet" href="css/common.css">
+        <link rel="stylesheet" href="css/about.css">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Kanit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+        <header>
+            <nav class="navbar">
+                <div class="navbar-logo">
+                    <a href="index.html">
+                        <img src="assets/logos/buildcraft-logo.png" alt="BuildCraft Logo">
+                    </a>
+                </div>
+
+                <ul class="navbar-menu" id="navbar-menu">
+                    <li><a href="index.html" data-i18n="nav.home">หน้าหลัก</a></li>
+                    <li><a href="about.html" class="active" data-i18n="nav.about">เกี่ยวกับเรา</a></li>
+                    <li><a href="services.html" data-i18n="nav.services">บริการ</a></li>
+                    <li><a href="projects.html" data-i18n="nav.projects">ผลงาน</a></li>
+                    <li><a href="contact.html" data-i18n="nav.contact">ติดต่อเรา</a></li>
+                    <li class="mobile-quote-item">
+                        <a class="mobile-quote-button" href="contact.html#quote-form">
+                            <img src="assets/icons/headset.svg" alt="" width="20" height="20">
+                            <span data-i18n="nav.quote-button">ขอใบเสนอราคา</span>
+                        </a>
+                    </li>
+                </ul>
+
+                <div class="navbar-actions">
+                    <button type="button" class="active" data-lang="th">TH</button>
+                    <span class="language-divider">|</span>
+                    <button type="button" data-lang="en">EN</button>
+
+                    <a class="quote-button" href="contact.html#quote-form">
+                        <img src="assets/icons/headset.svg" alt="" width="20" height="20">
+                        <span data-i18n="nav.quote-button">ขอใบเสนอราคา</span>
+                    </a>
+                </div>
+
+                <button class="menu-toggle" type="button" aria-label="เปิดเมนูนำทาง" aria-expanded="false" aria-controls="navbar-menu">☰</button>
+            </nav>
+
+        </header>
+
+        <main>
+            <section id="about-banner">
+                <div class="about-banner-content">
+                    <nav class="about-breadcrumb">
+                        <ul>
+                            <li class="about-links">
+                                <a data-i18n="nav.home" href="index.html">หน้าหลัก</a>
+                                <span aria-hidden="true">&gt;</span>
+                                <span data-i18n="nav.about">เกี่ยวกับเรา</span>
+                                
+                            </li>
+                        </ul>
+                    </nav>
+
+                    <div class="about-heading-group">
+                        <div class="about-banner-title">
+                            <h1>
+                                About
+                                <span>Us</span>
+                            </h1>
+                        </div>
+
+                        <div class="about-banner-subtitle">
+                            <p data-i18n="about.banner-subtitle">รู้จัก BuildCraft ให้มากขึ้น</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="company-overview">
+                <div class="overview-container">
+                    <div class="overview-image">
+                        <img src="assets/images/company.png" alt="Company BuildCraft">
+                    </div>
+
+                    <div class="overview-content">
+                        <div class="overview-heading-group">
+                            <p class="overview-heading">
+                                <span class="overview-subtitle1" data-i18n="overview.subtitle">รู้จักกับ</span>
+                                <span class="overview-subtitle2">BuildCraft</span>
+                            </p>
+
+                            <h2 class="overview-title" data-i18n="overview.title">บริษัท รับเหมาก่อสร้างครบวงจร</h2>
+                        </div>
+
+                        <p class="overview-description" data-i18n="overview.description">
+                            BuildCraft เป็นบริษัทรับเหมาก่อสร้างและพัฒนาโครงการอสังหาริมทรัพย์
+                            ที่มุ่งเน้นคุณภาพ มาตรฐานงานวิศวกรรม ความปลอดภัย
+                            และการส่งมอบงานตรงเวลาด้วยทีมงานที่มีประสบการณ์ยาวนาน
+                            พร้อมดูแลทุกขั้นตอนตั้งแต่การออกแบบ
+                            วางแผน ก่อสร้าง ไปจนถึงส่งมอบงาน
+                        </p>
+                    
+                        <div class="overview-statistics">
+                            <div class="overview-statistics-card">
+                                <img src="assets/icons/experience.svg" alt="" width="48" height="48">
+                    
+                                <div class="overview-statistics-info">
+                                    <h2 class="overview-statistics-title">10+</h2>
+                                    <p class="overview-statistics-subtitle" data-i18n="statistics.subtitle-1">ปีประสบการณ์</p>
+                                </div>
+                            </div>
+
+                            <div class="overview-statistics-card">
+                                <img src="assets/icons/projects.svg" alt="" width="48" height="48">
+
+                                <div class="overview-statistics-info">
+                                    <h2 class="overview-statistics-title">200+</h2>
+                                    <p class="overview-statistics-subtitle" data-i18n="statistics.subtitle-2">โครงการที่ดำเนินการ</p>
+                                </div>
+                            </div>
+
+                            <div class="overview-statistics-card">
+                                <img src="assets/icons/team.svg" alt="" width="48" height="48">
+
+                                <div class="overview-statistics-info">
+                                    <h2 class="overview-statistics-title">50+</h2>
+                                    <p class="overview-statistics-subtitle" data-i18n="statistics.subtitle-3">ทีมงานมืออาชีพ</p>
+                                </div>
+                            </div>
+
+                            <div class="overview-statistics-card">
+                                <img src="assets/icons/satisfaction.svg" alt="" width="48" height="48">
+
+                                <div class="overview-statistics-info">
+                                    <h2 class="overview-statistics-title">98%</h2>
+                                    <p class="overview-statistics-subtitle" data-i18n="statistics.subtitle-4">ความพึงพอใจของลูกค้า</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="company-values">
+                <div class="values-container">
+                    <div class="values-card">
+                        <div class="card-01">
+                            <div class="values-card-heading">
+                                <img src="assets/icons/vision.svg" alt="" width="40" height="40">
+                                <h2 data-i18n="values.title1">วิสัยทัศน์</h2>
+                            </div>
+
+                            <div class="values-card-subtitle">
+                                <p data-i18n="values.subtitle">
+                                    เป็นบริษัทก่อสร้างที่ลูกค้าไว้วางใจ
+                                    ด้วยคุณภาพงานและบริการที่เป็นเลิศ
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="values-card">
+                        <div class="card-02">
+                            <div class="values-card-heading">
+                                <img src="assets/icons/mission.svg" alt="" width="40" height="40">
+                                <h2 data-i18n="values.title2">พันธกิจ</h2>
+                            </div>
+
+                            <div class="values-card-description">
+                                <div class="values-description-list">
+                                    <img src="assets/icons/check-circle.svg" alt="" width="20" height="20">
+                                    <p data-i18n="mission.list1">ส่งมอบงานก่อสร้างคุณภาพมาตรฐาน</p>
+                                </div>
+
+                                <div class="values-description-list">
+                                    <img src="assets/icons/check-circle.svg" alt="" width="20" height="20">
+                                    <p data-i18n="mission.list2">บริหารโครงการอย่างมีประสิทธิภาพ</p>
+                                </div>
+
+                                <div class="values-description-list">
+                                    <img src="assets/icons/check-circle.svg" alt="" width="20" height="20">
+                                    <p data-i18n="mission.list3">พัฒนาทีมงานและเทคโนโลยีอย่างต่อเนื่อง</p>
+                                </div>
+
+                                <div class="values-description-list">
+                                    <img src="assets/icons/check-circle.svg" alt="" width="20" height="20">
+                                    <p data-i18n="mission.list4">สร้างความพึงพอใจสูงสุดให้กับลูกค้า</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="values-card">
+                        <div class="card-03">
+                            <div class="values-card-heading">
+                                <img src="assets/icons/core-values.svg" alt="" width="40" height="40">
+                                <h2 data-i18n="values.title3">ค่านิยมองค์กร</h2>
+                            </div>
+                        
+                            <div class="values-card-description">
+                                <div class="values-description-list">
+                                    <img src="assets/icons/check-circle.svg" alt="" width="20" height="20">
+                                    <p data-i18n="core.list1">คุณภาพ</p>
+                                </div>
+
+                                <div class="values-description-list">
+                                    <img src="assets/icons/check-circle.svg" alt="" width="20" height="20">
+                                    <p data-i18n="core.list2">ความซื่อสัตย์</p>
+                                </div>
+
+                                <div class="values-description-list">
+                                    <img src="assets/icons/check-circle.svg" alt="" width="20" height="20">
+                                    <p data-i18n="core.list3">ความปลอดภัย</p>
+                                </div>
+
+                                <div class="values-description-list">
+                                    <img src="assets/icons/check-circle.svg" alt="" width="20" height="20">
+                                    <p data-i18n="core.list4">ความรับผิดชอบ</p>
+                                </div>
+
+                                <div class="values-description-list">
+                                    <img src="assets/icons/check-circle.svg" alt="" width="20" height="20">
+                                    <p data-i18n="core.list5">การพัฒนาอย่างต่อเนื่อง</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="footer-container">
+                <div class="footer-brand">
+                    <h3>BuildCraft</h3>
+                    <span>Construction & Engineering</span>
+                    <p data-i18n="footer.brand-description">บริษัทรับเหมาก่อสร้างครบวงจร พร้อมดูแลทุกขั้นตอน</p>
+                </div>
+
+                <div class="footer-links">
+                    <h3 data-i18n="footer.links-title">เมนูหลัก</h3>
+                    <ul>
+                        <li><a href="index.html" data-i18n="nav.home">หน้าหลัก</a></li>
+                        <li><a href="about.html" data-i18n="nav.about">เกี่ยวกับเรา</a></li>
+                        <li><a href="services.html" data-i18n="nav.services">บริการ</a></li>
+                        <li><a href="projects.html" data-i18n="nav.projects">ผลงาน</a></li>
+                        <li><a href="contact.html" data-i18n="nav.contact">ติดต่อเรา</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-services">
+                    <h3 data-i18n="footer.services-title">บริการของเรา</h3>
+                    <div class="footer-services-links">
+                        <ul>
+                            <li><a href="services.html#house-building" data-i18n="services.card-title1">รับสร้างบ้าน</a></li>
+                            <li><a href="services.html#extension" data-i18n="services.card-title2">ต่อเติมอาคาร</a></li>
+                            <li><a href="services.html#renovation" data-i18n="services.card-title3">รีโนเวท</a></li>
+                            <li><a href="services.html#general-construction" data-i18n="services.card-title4">งานก่อสร้างทั่วไป</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="footer-contact">
+                    <h3 data-i18n="footer.contact-title">ติดต่อเรา</h3>
+
+                    <div class="footer-contact-links">
+                        <ul>
+                            <li><a href="tel:0812345678" data-i18n="contact.tel">โทรศัพท์</a></li>
+                            <li><a href="mailto:contact@buildcraft.com" data-i18n="contact.email">อีเมล</a></li>
+                            <li><a href="contact.html#map" data-i18n="contact.address">ที่อยู่บริษัท</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 BuildCraft. All Rights Reserved.</p>
+            </div>
+        </footer>
+
+        <script src="js/translations.js"></script>
+        <script src="js/main.js"></script>
+    </body>
+</html>

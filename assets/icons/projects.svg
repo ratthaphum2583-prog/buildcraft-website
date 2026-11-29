@@ -1,0 +1,35 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="64" height="64"
+     viewBox="0 0 64 64"
+     fill="none"
+     stroke="#FF8500"
+     stroke-width="3"
+     stroke-linecap="round"
+     stroke-linejoin="round">
+
+  <!-- Ground -->
+  <path d="M7 56H57"/>
+
+  <!-- Main building -->
+  <path d="M12 56V21L27 15L40 21V56"/>
+
+  <!-- Secondary building -->
+  <path d="M40 30L53 26V56"/>
+
+  <!-- Windows -->
+  <path d="M18 26H24V33H18Z
+           M29 26H35V33H29Z
+           M18 39H24V46H18Z
+           M29 39H35V46H29Z"/>
+
+  <path d="M45 35H49M45 43H49"/>
+
+  <!-- Entrance -->
+  <path d="M25 56V49H32V56"/>
+
+  <!-- Roof and construction detail -->
+  <path d="M12 21L27 15L40 21"/>
+  <path d="M27 15V9H34"/>
+
+</svg>

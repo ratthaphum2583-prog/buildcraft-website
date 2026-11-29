@@ -1,0 +1,30 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="64"
+     height="64"
+     viewBox="0 0 64 64"
+     fill="none"
+     stroke="#FF8500"
+     stroke-width="3"
+     stroke-linecap="round"
+     stroke-linejoin="round">
+
+  <!-- Center person -->
+  <circle cx="32" cy="20" r="7"/>
+
+  <!-- Left person -->
+  <circle cx="13" cy="26" r="6"/>
+
+  <!-- Right person -->
+  <circle cx="51" cy="26" r="6"/>
+
+  <!-- Center body -->
+  <path d="M18 53V47C18 39 24 35 32 35S46 39 46 47V53"/>
+
+  <!-- Left body -->
+  <path d="M5 51V46C5 39 9 36 16 36H19"/>
+
+  <!-- Right body -->
+  <path d="M59 51V46C59 39 55 36 48 36H45"/>
+
+</svg>
