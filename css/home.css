@@ -153,7 +153,8 @@
 #services-preview {
     display: grid;
     grid-template-columns: 38% 62%;
-    height: 240px;
+    height: auto;
+    min-height: 240px;
     align-items: stretch;
     background-color: var(--color-primary);
     border-bottom: 1px solid rgba(255, 255, 255, 0.08);
@@ -465,7 +466,7 @@
 }
 
 
-@media (max-width: 1024px) {
+@media (max-width: 1200px) {
     .hero-container {
         padding: 40px 8%;
         min-height: 450px;
