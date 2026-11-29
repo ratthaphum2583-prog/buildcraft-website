@@ -408,7 +408,7 @@
     z-index: 1;
 }
 
-@media (max-width: 1024px) {
+@media (max-width: 1200px) {
     #projects-banner {
         height: 260px;
     }

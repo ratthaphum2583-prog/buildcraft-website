@@ -291,7 +291,7 @@
     flex-shrink: 0;
 }
 
-@media (max-width: 1024px) {
+@media (max-width: 1200px) {
     #about-banner {
         height: 220px;
         background-size: cover;
