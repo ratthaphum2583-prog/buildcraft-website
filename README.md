@@ -117,11 +117,26 @@ Testing covered navigation, page layouts, bilingual content, project filtering, 
 
 ## Screenshots
 
-Screenshots of the completed website will be added.
+### Home Page
+![BuildCraft Home Page](screenshots/home-desktop.png)
+
+### About Us Page
+![BuildCraft About Us Page](screenshots/about-desktop.png)
+
+### Services Page
+![BuildCraft Services Page](screenshots/services-desktop.png)
+
+### Projects Page
+![BuildCraft Projects Page](screenshots/projects-desktop.png)
+
+### Contact Us Page
+![BuildCraft Contact Us Page](screenshots/contact-desktop.png)
 
 ## Live Demo
 
-Live website URL: To be added after deployment.
+🌐 [View Live Website](https://ratthaphum2583-prog.github.io/buildcraft-website/)
+
+The website is hosted on GitHub Pages and supports both Thai and English.
 
 ## Project Status
 
